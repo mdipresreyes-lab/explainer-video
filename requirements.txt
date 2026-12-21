@@ -1,0 +1,7 @@
+# Python deps used by the render pipeline (install into a local venv:
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+#   export EXPLAINER_PYTHON=$PWD/.venv/bin/python)
+numpy        # readcheck QA + audio mix
+pillow       # readcheck QA
+scipy        # audio mix (Foley / BGM / -14 LUFS master)
+# edge-tts   # optional free voiceover; sends narration text to Microsoft's online TTS service
