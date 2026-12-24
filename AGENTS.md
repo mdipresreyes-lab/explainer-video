@@ -1,5 +1,7 @@
 # Explainer Video (`doorlessai/explainer-video`) — Agent Guide
 
+Before any task, read WIKI.md and follow its Protocol section. Verify the wiki is current before starting. Sign and date-stamp every wiki change with agent, machine, date, and why.
+
 Welcome! This repository is an open-source (MIT) pure-code motion graphics & YouTube explainer video studio for AI coding agents (**Google Antigravity**, **Claude Code**, **OpenAI Codex**, **Cursor**, and **Gemini CLI**).
 
 ## Key Entry Points
